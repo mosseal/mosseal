@@ -6,6 +6,18 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 with the envelope-format caveat described in [`docs/versioning.md`](docs/versioning.md).
 
+## [0.3.1] - 2026-12-15
+
+### Changed
+
+- **Dependency refresh** — the Rust workspace was updated to the latest
+  semver-compatible releases (`clap` 4.6.10, `serde`/`serde_json` 1.0.230/1.0.157,
+  `sha2` 0.11.3, `rand` 0.10.5, `zeroize` 1.9.2, `thiserror` 2.0.21, `base64`
+  0.23.1, `wasm-bindgen` 0.2.130, and `web-sys`/`js-sys` 0.3.107), and both npm
+  packages refreshed their dev tooling (`vite` 8.4.4, `vitest` 5.1.2, `oxlint`
+  1.98.0, `@types/node` 26.6.12, `@playwright/test` 1.66.0). No API, envelope, or
+  wire-format changes.
+
 ## [0.3.0] - 2026-10-19
 
 ### Added
@@ -335,7 +347,9 @@ with the envelope-format caveat described in [`docs/versioning.md`](docs/version
   unchanged (first success wins). `FetchTimes` gained `fetch_all_unix_secs` (defaulted,
   so existing fetchers are unaffected).
 
-[Unreleased]: https://github.com/mosseal/mosseal/compare/v0.2.3...HEAD
+[Unreleased]: https://github.com/mosseal/mosseal/compare/v0.3.1...HEAD
+[0.3.1]: https://github.com/mosseal/mosseal/compare/v0.3.0...v0.3.1
+[0.3.0]: https://github.com/mosseal/mosseal/compare/v0.2.3...v0.3.0
 [0.2.3]: https://github.com/mosseal/mosseal/compare/v0.2.2...v0.2.3
 [0.2.2]: https://github.com/mosseal/mosseal/compare/v0.2.1...v0.2.2
 [0.2.1]: https://github.com/mosseal/mosseal/compare/v0.2.0...v0.2.1

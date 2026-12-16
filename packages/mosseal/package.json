@@ -1,6 +1,6 @@
 {
   "name": "@mosseal/cli",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "CLI builder for MOSSEAL: validates env, injects secrets via Rust codegen, and compiles the per-consumer wasm (spec 05).",
   "type": "module",
   "bin": {
@@ -25,11 +25,11 @@
     "prepack": "node ../../scripts/sync-core-crate.mjs && node ../../scripts/sync-admin-wasm.mjs"
   },
   "devDependencies": {
-    "@types/node": "^26",
-    "oxlint": "^1.85.0",
+    "@types/node": "^26.6.12",
+    "oxlint": "^1.98.0",
     "typescript": "^7.0.2",
-    "vite": "^8.3.1",
-    "vitest": "^5.0.2"
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
   },
   "keywords": [
     "mosseal",

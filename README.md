@@ -10,6 +10,10 @@ This library is designed for quickly sharing low security or short-lived secrets
 
 It is **not** a replacement for TLS, PKI, or any other cryptographic protocol. It is purely a convenience tool for sharing secrets in relatively low-risk scenarios.
 
+## AI Usage Disclaimer
+
+This project is **mostly** written by a mix of AI models with human oversight and guidance. While most AI-generated content has been manually reviewed, please still exercise caution. As this project/package was started for a smaller, non-essential part of another codebase, I deemed it is acceptable to use AI for the parts that I have zero interest in. Only use if the risk level is acceptable.
+
 
 ## Threat Model & Security Guarantees
 
